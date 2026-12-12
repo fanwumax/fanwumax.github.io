@@ -1,12 +1,12 @@
 {
-    "last_updated": "2026-12-11T13:38:57.870413Z",
+    "last_updated": "2026-12-12T13:39:45.379670Z",
     "author": {
         "name": "Fan Wu",
         "affiliations": "Alibaba Cainiao Network",
         "email": "Verified email at cainiao.com",
         "cited_by": {
             "citations": {
-                "all": 702,
+                "all": 706,
                 "since_2019": null
             },
             "h_index": {
@@ -22,7 +22,7 @@
     "citation_graph": [
         {
             "year": 2017,
-            "citations": 8
+            "citations": 9
         },
         {
             "year": 2018,
@@ -50,7 +50,7 @@
         },
         {
             "year": 2024,
-            "citations": 151
+            "citations": 149
         },
         {
             "year": 2025,
@@ -58,7 +58,7 @@
         },
         {
             "year": 2026,
-            "citations": 83
+            "citations": 88
         }
     ],
     "publications": [
@@ -69,7 +69,7 @@
             "authors": "Z Xiao, Y Wang, K Fu, F Wu",
             "publication": "ISPRS International Journal of Geo-Information 6 (2), 57, 2017",
             "cited_by": {
-                "value": 250,
+                "value": 251,
                 "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15332096482201017594"
             },
             "year": "2017"
@@ -105,7 +105,7 @@
             "authors": "H Wen, Y Lin, X Mao, F Wu, Y Zhao, H Wang, J Zheng, L Wu, H Hu, ...",
             "publication": "Proceedings of the 28th ACM SIGKDD conference on knowledge discovery and …, 2022",
             "cited_by": {
-                "value": 80,
+                "value": 81,
                 "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15762923462730632688"
             },
             "year": "2022"
@@ -165,7 +165,7 @@
             "authors": "Y Qiang, H Wen, L Wu, X Mao, F Wu, H Wan, H Hu",
             "publication": "2023 IEEE 39th International Conference on Data Engineering (ICDE), 3106-3112, 2023",
             "cited_by": {
-                "value": 19,
+                "value": 20,
                 "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3392569264024721955"
             },
             "year": "2023"
@@ -177,7 +177,7 @@
             "authors": "X Mao, H Wan, H Wen, F Wu, J Zheng, Y Qiang, S Guo, L Wu, H Hu, Y Lin",
             "publication": "Proceedings of the AAAI Conference on Artificial Intelligence 37 (4), 4561-4568, 2023",
             "cited_by": {
-                "value": 15,
+                "value": 16,
                 "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=8085837359985723619"
             },
             "year": "2023"
