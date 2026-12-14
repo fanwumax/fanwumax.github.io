@@ -1,12 +1,12 @@
 {
-    "last_updated": "2026-12-13T11:39:43.532205Z",
+    "last_updated": "2026-12-14T12:24:41.066279Z",
     "author": {
         "name": "Fan Wu",
         "affiliations": "Alibaba Cainiao Network",
         "email": "Verified email at cainiao.com",
         "cited_by": {
             "citations": {
-                "all": 706,
+                "all": 707,
                 "since_2019": null
             },
             "h_index": {
@@ -58,7 +58,7 @@
         },
         {
             "year": 2026,
-            "citations": 88
+            "citations": 89
         }
     ],
     "publications": [
@@ -129,7 +129,7 @@
             "authors": "H Wen, Y Lin, H Wan, S Guo, F Wu, L Wu, C Song, Y Xu",
             "publication": "ACM Transactions on Intelligent Systems and Technology (TIST) 13 (2), 1-23, 2022",
             "cited_by": {
-                "value": 33,
+                "value": 34,
                 "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=11349664376475830398"
             },
             "year": "2022"
