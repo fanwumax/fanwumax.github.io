@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-14T12:24:41.066279Z",
+    "last_updated": "2026-12-15T18:16:48.948885Z",
     "author": {
         "name": "Fan Wu",
         "affiliations": "Alibaba Cainiao Network",
@@ -46,7 +46,7 @@
         },
         {
             "year": 2023,
-            "citations": 91
+            "citations": 90
         },
         {
             "year": 2024,
@@ -54,11 +54,11 @@
         },
         {
             "year": 2025,
-            "citations": 125
+            "citations": 117
         },
         {
             "year": 2026,
-            "citations": 89
+            "citations": 98
         }
     ],
     "publications": [
